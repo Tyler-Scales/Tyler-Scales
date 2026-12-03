@@ -46,8 +46,6 @@ Before a team adopts something new, leaders need to know what it is worth and wh
 **AI enablement:** AI governance and readiness programs, workforce training, workflow redesign, adoption measurement, security testing of AI agents
 **AI:** LLM application design, agentic workflows, evals and LLM judges, AI-assisted data collection, Claude API, Claude Code, OpenAI API
 **Data:** CMS claims, cost reports (HCRIS) and Provider of Services files, NOAA/NHC storm data, Census ACS, pandas, statsmodels, reproducible pipelines
-**Languages and frameworks:** Python, TypeScript, JavaScript, React, Electron, Flask, Express, Astro
-**Healthcare:** Critical access hospitals, FQHCs, emergency departments, CAH reimbursement, emergency preparedness, health informatics
 
 ### Credentials
 
